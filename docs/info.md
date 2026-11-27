@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
-
+This proyect is a two traffic light, it works with integrate circuit, when the green light of the first traffic light
+ is on the second traffic light the red light is on.
+ 
 ## How to test
 
 Explain how to use your project
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+6 leds(2 red light, 2 yellow light, 2 green light)
